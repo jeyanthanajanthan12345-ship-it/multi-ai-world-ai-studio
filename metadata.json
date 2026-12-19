@@ -1,0 +1,6 @@
+{
+  "name": "MultiAI World",
+  "description": "One World. Every AI Specialist. Unified multilingual AI workspace with 17 AI specialists, English/Tamil/Sinhala support, conversations, memory, projects, documents, and autopilot workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
